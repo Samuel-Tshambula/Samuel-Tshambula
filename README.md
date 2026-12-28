@@ -1,6 +1,6 @@
 # Bonjour, je suis Sam Tshambula 👋
 
-🎓 Master en ingénierie des réseaux et télécommunications  
+🎓 Ingénieur en informatique appliquée  
 💻 Passionné par les réseaux informatiques, l’administration système et le support IT  
 🎯 Je recherche une opportunité comme technicien support IT ou administrateur systèmes junior
 
