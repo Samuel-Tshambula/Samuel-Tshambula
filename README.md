@@ -1,8 +1,10 @@
-# Bonjour, je suis Sam Tshambula 👋
+# 👋 Bienvenue sur mon profil.
 
 🎓 Ingénieur en informatique appliquée  
 💻 Passionné par les réseaux informatiques, l’administration système et le support IT  
 🎯 Je recherche une opportunité comme technicien support IT ou administrateur systèmes junior
+
+Ici, je documente mes LAB pratiques réalisés dans un environnement de test, Chaque dépôt contient les étapes, les commandes, les captures d'écran et ce que j'en ai retenu.
 
 ## Mes domaines d’intérêt
 
